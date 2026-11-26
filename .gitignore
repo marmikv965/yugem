@@ -1,3 +1,14 @@
 backend/.env 
 backend/.env
 backend/.env
+
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+.next/
+uploads/
